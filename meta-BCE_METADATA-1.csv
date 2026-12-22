@@ -1,0 +1,105 @@
+﻿Column #,Column name,Type,Description
+1,C_BLUES,binary,Identifier if study is conducted within or outside of the C-BLUES project. 0=Study conducted outside of the C-BLUES project; 1=Study conducted within the C-BLUES project
+2,meta_BCE_ref_id,string,"Unique reference ID for each study, for internal use"
+3,Authors,string,Author names of source study
+4,Article_DOI,string,Digital Object Identifier
+5,BCE,string,Type of Blue Carbon Ecosystem category: Seagrass/Saltmarsh/Mangrove/Macroalgae
+6,Species,string,Species name
+7,Level,string,Level of biological organization: Fragment/Organism/Population/Community/Soil
+8,Abiotic_drivers,string,List of abiotic drivers tested
+9,Geographical_region,string,Study location/region as reported.
+10,Latitude_dd,numeric,Latitude in decimal degrees.
+11,Longitude_dd,numeric,Longitude in decimal degrees.
+12,Collection_depth_m,numeric,Water depth in meters at collection site
+13,Treatment,string,Experimental treatment or condition.
+14,Exp_Start_Date,mixed (numeric + text),Experiment start date.
+15,Exp_End_Date,mixed (numeric + text),Experiment end date.
+16,Duration_days,numeric,Experiment duration in days.
+17,Sample_size_n,numeric,Sample size used for calculation of means
+18,Irradiance,numeric,Reported irradiance in µmol photons m-2 s-1
+19,Daily_cumulative_irradiance,,Daily cumulative photosynthetically active irradiance in mmol m-2 d-1
+20,Light_cycle,string,Photoperiod or light-cycle description
+21,Water_level,numeric,Water level in meters (sometimes reported for saltmarsh/wetland studies)
+22,Min_Temperature,numeric,Minimum temperature reported in °C
+23,Max_Temperature,numeric,Maximum temperature reported in °C
+24,Mean_Temperature ,numeric,Mean temperature reported in °C
+25,Error_Temperature ,numeric,Uncertainty/error value associated with Temperature
+26,Error_type_Temperature,string,Type of uncertainty/statistical error reported for Temperature.
+27,Mean_pH,numeric,Mean value for pH
+28,Error_pH,numeric,Uncertainty/error value associated with pH.
+29,Error_type_pH,string,Type of uncertainty/statistical error reported for pH.
+30,Min_Salinity,numeric,Minimum value for Salinity
+31,Max_Salinity,numeric,Maximum reported value for Salinity
+32,Mean_Salinity,numeric,Mean value for Salinity.
+33,Error_Salinity,numeric,Uncertainty/error value associated with Salinity.
+34,Error_type_salinity,string,Type of uncertainty/statistical error reported for salinity.
+35,Mean_Total_Alkalinity,numeric,Mean value for Total Alkalinity in µmol kg-1
+36,Error_Total_Alkalinity,numeric,Uncertainty/error value associated with Total Alkalinity in µmol kg-1
+37,Error_type_Total_Alkalinity,string,Type of uncertainty/statistical error reported for Total Alkalinity
+38,Mean_DIC,numeric,Mean value for Dissolved Inorganic Carbon in µmol kg-1
+39,Error_DIC,numeric,Uncertainty/error value associated with DIC in µmol kg-1
+40,Error_type_DIC,string,Type of uncertainty/statistical error reported for DIC
+41,Mean_pCO2,numeric,Mean value for pCO2 in µatm
+42,Error_pCO2,numeric,Uncertainty/error value associated with pCO2
+43,Error_type_pCO2,string,Type of uncertainty/statistical error reported for pCO2
+44,Mean_DIN,numeric,Mean value for Dissolved Inorganic Nitrogen
+45,Error_DIN,numeric,Uncertainty/error value associated with DIN.
+46,Error_type_DIN,string,Type of uncertainty/statistical error reported for DIN.
+47,Mean_NO3,numeric,Mean value for NO3.
+48,Error_NO3,numeric,Uncertainty/error value associated with NO3.
+49,Error_type_NO3,string,Type of uncertainty/statistical error reported for NO3.
+50,Mean_NH4,numeric,Mean value for NH4
+51,Error_NH4,numeric,Uncertainty/error value associated with NH4
+52,Error_type_NH4,string,Type of uncertainty/statistical error reported for NH4.
+53,Mean_PO4,numeric,Mean value for PO4
+54,Error_PO4,numeric,Uncertainty/error value associated with PO4
+55,Error_type_PO4,string,Type of uncertainty/statistical error reported for PO4
+56,Mean_linear_extension,numeric,Mean value for linear extension in mm d-1
+57,Error_linear_extension,numeric,Uncertainty/error value associated with linear extension (mm d-1).
+58,Error_type_linear_extension,string,Type of uncertainty/statistical error reported for linear extension.
+59,Mean_Biomass_growth,numeric,Mean value for Biomass growth (g d-1).
+60,Error_Biomass_growth,numeric,Uncertainty/error value associated with Biomass growth (g d-1).
+61,Error_type_biomass_growth,string,Type of uncertainty/statistical error reported for biomass growth.
+62,Relative_growth,numeric,Relative growth rate in %growth d-1
+63,Error_Relative_growth,numeric,Uncertainty/error value associated with Relative growth (% d-1).
+64,Error_type_Relative_growth,string,Type of uncertainty/statistical error reported for Relative growth.
+65,ΔShoot_density/Leaf_count,numeric,Change in shoot density or leaf count
+66,Error_ΔShoot_density,numeric,Uncertainty/error value associated with delta shoot density
+67,Error_type_ΔShoot_density,string,Type of uncertainty/statistical error reported for ΔShoot density.
+68,Leaf/shoot_survival,numeric,Leaf or shoot survival proportion/percentage
+69,Error_survival,numeric,Uncertainty/error value associated with survival (%).
+70,Error_type_survival,string,Type of uncertainty/statistical error reported for survival.
+71,Flux_unit,string,Unit basis for reported flux measurements.
+72,Mean_GPP,numeric,Mean value for Gross Primary Productivity 
+73,Error_GPP,numeric,Uncertainty/error value associated with GPP.
+74,Error_type_GPP,string,Type of uncertainty/statistical error reported for GPP.
+75,Mean_R,numeric,Mean value for Respiration
+76,Error_R,numeric,Uncertainty/error value associated with R.
+77,Error_type_R,string,Type of uncertainty/statistical error reported for R.
+78,Mean_NPP,numeric,Mean value for Net Primary Productivity
+79,Error_NPP,numeric,Uncertainty/error value associated with NPP.
+80,Error_type_NPP,string,Type of uncertainty/statistical error reported for NPP.
+81,Interface,string,"Interface across which flux was measured (e.g. sediment-water, water-air)."
+82,Flux_unit,string,Unit associated with the adjacent flux measurement fields.
+83,CO2_flux,numeric,Mean CO2 flux
+84,Error_CO2_flux,numeric,Uncertainty/error value associated with CO2 flux.
+85,Error_type_CO2_flux,string,Type of uncertainty/statistical error reported for CO2 flux.
+86,CH4_flux,numeric,Mean CH4 flux
+87,Error_CH4_flux,numeric,Uncertainty/error value associated with CH4 flux.
+88,Error_type_CH4_flux,string,Type of uncertainty/statistical error reported for CH4 flux.
+89,N2O_flux,numeric,Men N2O flux
+90,Error_N2O_flux,numeric,Uncertainty/error value associated with N2O flux.
+91,Error_type_N2O_flux,string,Type of uncertainty/statistical error reported for N2O flux.
+92,Fv_Fm,numeric,Maximum quantum yield of photosystem II (Fv/Fm).
+93,ETR,numeric,Electron transport rate.
+94,ETRmax,numeric,Maximum electron transport rate.
+95,C_content,numeric,Carbon content as a percentage.
+96,N_content,numeric,Nitrogen content as a percentage.
+97,C_N_ratio,numeric,Carbon-to-nitrogen ratio.
+98,Unit_Chla,string,Unit associated with the adjacent content measurement field(s).
+99,Chl_a_content,numeric,Chlorophyll-a content.
+100,Error_chl_a,numeric,Uncertainty/error value associated with chl a.
+101,Error_type_chl_a,string,Type of uncertainty/statistical error reported for chl a.
+102,Comment,string,Free-text notes or comments about the record.
+103,Comment2,string,Free-text notes or comments about the record.
+104,meta_BCE_data_retrieval,string,Method/source used to retrieve the data from papers
